@@ -1,0 +1,5 @@
+https://example.com/
+https://EXAMPLE.com:443/docs
+https://docs.python.org/3/
+http://example.org/about
+неверная строка
